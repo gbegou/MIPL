@@ -13,10 +13,10 @@ preview = ARGV.include?("--preview")
 root = File.expand_path("_site")
 base = ENV.fetch("SITE_BASEURL", "/MIPL")
 tags = git("tag", "--merged", "origin/main").lines.map(&:strip).grep(/\Av\d+\.\d+(?:\.\d+)?\z/).sort_by { |t| t[1..].split(".").map(&:to_i) }.reverse
-tags.unshift("preview") if preview
-tags << "preview-test" if preview && tags.length == 1
+tags.unshift("draft") if preview
+tags << "preview-test" if preview && ENV["GITHUB_EVENT_NAME"] == "pull_request" && tags.length == 1
 abort "No release tags" if tags.empty?
-refs = tags.to_h { |t| [t, t.start_with?("preview") ? "HEAD" : t] }
+refs = tags.to_h { |t| [t, (t == "draft" || t.start_with?("preview")) ? "HEAD" : t] }
 versions = tags.map do |t|
   paths = git("ls-tree", "-r", "--name-only", refs[t], "docs").lines.map(&:strip)
   {"name" => t, "pages" => paths.grep(/\Adocs\/[^\/]+\.md\z/).map { |p| "/" + File.basename(p, ".md") + ".html" }}
