@@ -9,3 +9,6 @@ defaults:
       path: ""
     values:
       layout: default
+
+kramdown:
+  math_engine: mathjax

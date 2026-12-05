@@ -1,17 +1,70 @@
+---
+layout: default
+title: Mathematical formalism
+math: true
+---
 # Mathematical formalism
 
-Let B be the nominal cost, m applicable multipliers, p fixed penalties, S_k the balance and Q_k the allocation for period k.
+Let $B$ be the nominal cost, $m_i$ the applicable multipliers, $p_j$ the fixed penalties, $S_k$ the balance and $Q_k$ the allocation for period $k$. The index $k$ ranges over daily, weekly and annual periods, and $\tau_k$ denotes the corresponding overdraft rate.
 
-Base adjusted cost: `C = B * product(m) + sum(p)`.
+## Adjusted cost
 
-Effective cost: `E = C + sum_k(tau_k * max(0, C - max(0, S_k)))`.
+$$
+C = B \prod_i m_i + \sum_j p_j
+$$
 
-Debit each balance: `S_k = S_k - E`.
+## Effective cost
 
-Renewal: `S_k = Q_k + min(0, S_k)`.
+The uncovered portion for each period is
 
-Rebate b: `S_k = min(Q_k, S_k + b)`.
+$$
+D_k = \max(0, C - \max(0,S_k)).
+$$
 
-Overdraft charges are computed independently from C, without cascading. Existing debt does not compound. ORP applies whenever any balance is negative.
+The effective cost, including independent overdraft surcharges, is
 
-Example: C=40, balances (12,45,1800), reference rates (0.25,0.5,1). E=47; resulting balances (-35,-2,1753).
+$$
+E = C + \sum_k \tau_k D_k.
+$$
+
+## Balance updates
+
+Debit each balance:
+
+$$
+S_k \leftarrow S_k - E
+$$
+
+Renewal:
+
+$$
+S_k \leftarrow Q_k + \min(0,S_k)
+$$
+
+Rebate $b$:
+
+$$
+S_k \leftarrow \min(Q_k,S_k+b)
+$$
+
+Overdraft charges are computed independently from $C$, without cascading. Existing debt does not compound. An Operational Recovery Period (ORP) applies whenever any balance is negative.
+
+## Worked example
+
+For an adjusted cost of $C=40$ MIC, initial balances $(12,45,1800)$ and reference rates $(0.25,0.5,1)$:
+
+$$
+\begin{aligned}
+D_k &= (28,0,0),\\
+E &= 40+0.25\times28\\
+  &=47.
+\end{aligned}
+$$
+
+The resulting balances are
+
+$$
+(S_d,S_w,S_a)=(-35,-2,1753).
+$$
+
+Both daily and weekly balances are negative, triggering an ORP.
