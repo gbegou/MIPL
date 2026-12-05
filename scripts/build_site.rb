@@ -32,7 +32,12 @@ tags.each do |tag|
       config = {"baseurl" => [base, prefix].reject(&:empty?).join("/"), "version_root" => base, "release_version" => tag}
       extra = File.join(dir, "release.yml")
       File.write(extra, config.to_yaml)
-      system("bundle", "exec", "jekyll", "build", "--source", source, "--destination", File.join(root, prefix), "--config", "#{source}/_config.yml,#{extra}", exception: true)
+      Dir.mktmpdir do |destination|
+        system("bundle", "exec", "jekyll", "build", "--source", source, "--destination", destination, "--config", "#{source}/_config.yml,#{extra}", exception: true)
+        target = File.join(root, prefix)
+        FileUtils.mkdir_p(target)
+        FileUtils.cp_r(Dir.glob(File.join(destination, "*"), File::FNM_DOTMATCH).reject { |p| [".", ".."].include?(File.basename(p)) }, target)
+      end
     end
   end
 end
