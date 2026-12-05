@@ -38,3 +38,7 @@ Daily 25%; weekly 50%; annual 100%.
 Advance cancellation of unnecessary meeting +3; autonomous resolution of administrative problem +5; removal of reporting task or effective protection of operational time +10; durable procedure simplification +20.
 
 These numerical values are provisional reference parameters, not empirically calibrated thresholds.
+
+## Calibration (informative)
+
+The one-hour meeting tariff of 10 MIC corresponds to approximately six minutes of meeting time per MIC. The daily, weekly and annual allocations thus represent 72 minutes, 4.5 hours and 180 hours of equivalent meeting time, respectively. MIC also account for disruption and organisational burden; this is a reference calibration, not a universal time conversion.

@@ -1,9 +1,7 @@
 # Contributing
 
-Propose amendments through GitHub Issues. Describe the problem, rationale, proposed change and possible consequences. Exact wording is optional. Discuss openly; maintainers record decisions and rationale. Accepted amendments are implemented through reviewed pull requests referencing the issue and recorded in the changelog. No paid membership, certification or privileged commercial participation is required.
+Propose substantive amendments through GitHub Issues. Describe the problem, rationale and proposed change. Discuss openly; maintainers record decisions. Accepted amendments are implemented in reviewed pull requests and recorded in the changelog. Editorial corrections may be made directly on the preparation branch. Separate amendment branches are optional when useful. No paid participation is required.
 
-## Branching and releases
+## Releases
 
-`main` is reserved for approved releases and exceptional publication maintenance. Prepare each next version on `prepare/vX.Y`. Implement amendments on explicitly named `amendment/<issue>-<description>` branches, and corrections or documentation on `fix/<description>` or `docs/<description>` branches. Merge reviewed changes into the preparation branch before merging an approved version into main. Tag each official version on main; published tags MUST NOT be moved.
-
-GitHub Pages is deployed through GitHub Actions. Only official tagged versions are published, with the latest version at the site root and previous versions at permanent version-specific URLs.
+Prepare each version on `prepare/vX.Y`. Reserve `main` for approved releases and exceptional publication maintenance. Merge approved versions into main and tag them; published tags MUST NOT be moved. GitHub Pages publishes tagged releases and clearly labelled working drafts. Keep the process proportionate to the specification.

@@ -33,6 +33,18 @@ tags.each do |tag|
       text = text.gsub(/\]\(([\w-]+)\.md(?=[)#])/, '](\1.html')
       File.write(path, text)
     end
+    # Generate homepage includes from the canonical Markdown pages.
+    if File.read(File.join(source, "index.md")).include?("include specification/")
+      includes = File.join(source, "_includes", "specification")
+      FileUtils.mkdir_p(includes)
+      %w[principles credit-system reference-policy formalism adoption].each do |name|
+        body = File.read(File.join(source, "#{name}.md"))
+        body = body.sub(/\A---\n.*?\n---\n/m, "")
+        body = body.gsub(/^Version 0\.3\n\n/, "")
+        body = body.gsub(/^(#+)( )/) { "#" + $1 + $2 }
+        File.write(File.join(includes, "#{name}.md"), body)
+      end
+    end
     FileUtils.mkdir_p(File.join(source, "_data"))
     File.write(File.join(source, "_data", "versions.yml"), versions.to_yaml)
     [tag, *(tag == tags.first ? [""] : [])].each do |prefix|
