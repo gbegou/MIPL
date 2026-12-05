@@ -26,6 +26,13 @@ tags.each do |tag|
   Dir.mktmpdir do |dir|
     system("git archive #{refs[tag]} docs | tar -x -C #{dir}", exception: true)
     source = File.join(dir, "docs")
+    # Markdown without front matter is otherwise copied verbatim by Jekyll.
+    Dir.glob(File.join(source, "*.md")).each do |path|
+      text = File.read(path)
+      text = "---\nlayout: default\n---\n" + text unless text.start_with?("---\n")
+      text = text.gsub(/\]\(([\w-]+)\.md(?=[)#])/, '](\1.html')
+      File.write(path, text)
+    end
     FileUtils.mkdir_p(File.join(source, "_data"))
     File.write(File.join(source, "_data", "versions.yml"), versions.to_yaml)
     [tag, *(tag == tags.first ? [""] : [])].each do |prefix|

@@ -1,8 +1,25 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ page.title | default: site.title | escape }}</title>
-<style>body{font:17px/1.6 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem}header{display:flex;justify-content:space-between;align-items:center}nav a{margin-right:1rem}table{border-collapse:collapse}td,th{border:1px solid #aaa;padding:.4rem}</style></head>
-<body><header><a href="{{ '/' | relative_url }}">MIPL</a>{% include version-selector.html %}</header>
-<nav>{% for p in site.pages %}{% if p.ext == '.md' %}<a href="{{ p.url | relative_url }}">{{ p.title | default: p.name | escape }}</a>{% endif %}{% endfor %}</nav>
-{% if site.release_version == 'draft' %}<p role="status"><strong>DRAFT — Working version, not an official release.</strong></p>{% endif %}
-<main>{{ content }}</main></body></html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title | escape }}</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('mipl-theme')||'auto'}catch(e){}</script>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header class="top"><a class="brand" href="{{ '/index.html' | relative_url }}">MIPL <small>Open management framework</small></a><div class="controls">{% include version-selector.html %}<button id="theme" type="button" aria-label="Toggle light or dark mode">Theme</button></div></header>
+<div class="shell"><nav aria-label="Documentation"><span class="eyebrow">DOCUMENTATION</span>
+{% assign names = 'Overview|Fundamental principles|Credit system|Reference policy|Formalism|Adoption and conformance|Versions' | split: '|' %}
+{% assign paths = 'index|principles|credit-system|reference-policy|formalism|adoption|versions' | split: '|' %}
+{% for slug in paths %}{% assign href = slug | prepend: '/' | append: '.html' %}<a href="{{ href | relative_url }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ names[forloop.index0] }}</a>{% endfor %}
+</nav><main>
+{% if site.release_version == 'draft' %}<div class="draft">DRAFT <span>Working version — not an official release</span></div>{% endif %}
+<article>{{ content }}</article>
+<footer> MIPL · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/gbegou/MIPL">GitHub</a></footer>
+</main></div>
+<script>
+const button=document.getElementById('theme'), root=document.documentElement;
+function dark(){return root.dataset.theme==='dark'||(root.dataset.theme!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)}
+function label(){button.textContent=dark()?'☀ Light':'☾ Dark'}
+button.addEventListener('click',()=>{root.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('mipl-theme',root.dataset.theme)}catch(e){}label()});label();
+</script></body></html>

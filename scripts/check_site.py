@@ -16,6 +16,7 @@ class Links(HTMLParser):
 root = Path("_site")
 pages = list(root.rglob("*.html"))
 assert pages and (root / "index.html").is_file()
+assert not list(root.rglob("*.md")), "Raw Markdown leaked into published site"
 for page in pages:
     parser = Links()
     parser.feed(page.read_text(encoding="utf-8"))
@@ -24,6 +25,7 @@ for page in pages:
         url = urlsplit(link)
         if url.scheme or url.netloc or not url.path:
             continue
+        assert not url.path.endswith(".md"), (page, link)
         target = root / url.path.removeprefix("/MIPL/") if url.path.startswith("/MIPL/") else page.parent / url.path
         if target.is_dir():
             target /= "index.html"
