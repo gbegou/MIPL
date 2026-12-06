@@ -19,7 +19,23 @@ Daily: 12 MIC; weekly: 45 MIC; annual: 1800 MIC. Daily renewal on working days.
 
 ## Multipliers
 
-Normal anticipated request ×1; no agenda or interruption ×1.5 each; same-day request, meeting notice under 24 h or redundancy ×2 each; already transmitted information or contradictory instructions ×3 each; urgency caused by management's lack of anticipation ×4.
+Retain the highest applicable multiplier in each family (default ×1), then multiply the six family values.
+
+| Family | Aggravating factor | Multiplier |
+|---|---|---:|
+| A — Preparation | No agenda | 1.5 |
+| B — Operational disruption | Interruption of ongoing operational work | 1.5 |
+| C — Anticipation | Same-day request | 2 |
+| C — Anticipation | Meeting notice under 24 h | 2 |
+| C — Anticipation | Urgency caused by managerial lack of anticipation | 4 |
+| D — Redundancy | Redundant request | 2 |
+| D — Redundancy | Information already transmitted | 3 |
+| E — Instruction consistency | Contradictory instructions | 3 |
+| F — Declaration | Late declaration | 1.5 |
+| F — Declaration | Missing declaration | 2 |
+| F — Declaration | Manifestly underestimated declaration | 2 |
+| F — Declaration | Repeated declaration failure | 3 |
+
 
 ## Fixed penalties
 
@@ -27,7 +43,7 @@ Organizer over 10 min late +3; no useful meeting outcome, late cancellation of p
 
 ## Declaration failures (provisional)
 
-Late declaration ×1.5; missing or manifestly underestimated declaration ×2; repeated failure ×3; omitted aggravating factor +3; request for beneficiary to enter interaction +5. Interaction between overlapping declaration penalties remains open for amendment.
+Family F applies the maximum rule above. Omitted aggravating factor +3; request for beneficiary to enter interaction +5. These fixed penalties are added after multiplication. Declaration requirements remain subject to amendment #4.
 
 ## Overdraft rates
 

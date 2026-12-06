@@ -5,12 +5,12 @@ math: true
 ---
 # Mathematical formalism
 
-Let $B$ be the nominal cost, $m_i$ the applicable multipliers, $p_j$ the fixed penalties, $S_k$ the balance and $Q_k$ the allocation for period $k$. The index $k$ ranges over daily, weekly and annual periods, and $\tau_k$ denotes the corresponding overdraft rate.
+Let $B$ be the nominal cost, $\mathcal F$ the set of multiplier families, $\mathcal M_f$ the applicable multipliers within family $f$, $p_j$ the fixed penalties, $S_k$ the balance and $Q_k$ the allocation for period $k$. The index $k$ ranges over daily, weekly and annual periods, and $\tau_k$ denotes the corresponding overdraft rate.
 
 ## Adjusted cost
 
 $$
-C = B \prod_i m_i + \sum_j p_j
+M_f=\max(\{1\}\cup\mathcal M_f),\qquad C=B\prod_{f\in\mathcal F}M_f+\sum_j p_j
 $$
 
 ## Effective cost

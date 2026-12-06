@@ -5,3 +5,5 @@
 English consolidation; principles-only and credit-based adoption; requester-side declaration, administrative neutrality and implementation independence. Earlier drafts introduced quotas and persistent overdraft debt.
 
 - Accepted #2: independent overdraft surcharges, charged only to their corresponding ledger; updated formalism and examples.
+
+- Accepted #3: six multiplier families with maximum within each family and multiplication across families; updated reference policy, formalism and examples.
