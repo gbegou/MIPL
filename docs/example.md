@@ -22,3 +22,9 @@ Starting independently from full allocations, a one-hour meeting without an agen
 | Annual | 1800 | 60 | 1740 |
 
 An ORP begins. The daily debt requires five working-day renewals to reach zero, assuming no additional debits or rebates. Weekly recovery also requires its own renewal.
+
+## Declaration examples
+
+In the ordinary Monday ledger, the relevant question uses D1 and may be recorded by the initiator by the end of the working day. The planned 30-minute meeting uses D2 and is declared in advance. The meeting to prepare another meeting uses D3 because its adjusted cost is 13 MIC and it generates daily debt. The urgent meeting scenario also uses D3.
+
+Three separate relevant questions costing 1 MIC each may be recorded together under D1, provided attribution, dates and necessary chronology are preserved. If the daily balance is only 0.5 MIC, a further 1 MIC question requires D3 because it would generate debt. If recovery is already active, nonessential requests remain deferred.

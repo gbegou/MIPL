@@ -43,7 +43,7 @@ Organizer over 10 min late +3; no useful meeting outcome, late cancellation of p
 
 ## Declaration failures (provisional)
 
-Family F applies the maximum rule above. Omitted aggravating factor +3; request for beneficiary to enter interaction +5. These fixed penalties are added after multiplication. Declaration requirements remain subject to amendment #4.
+Family F applies the maximum rule above. Omitted aggravating factor +3; request for beneficiary to enter interaction +5. These fixed penalties are added after multiplication. Compliance is assessed against the applicable declaration regime. Permitted aggregation is not a declaration failure.
 
 ## Overdraft rates
 
@@ -62,3 +62,16 @@ The one-hour meeting tariff of 10 MIC corresponds to approximately six minutes o
 For illustrative working schedules of 8 hours/day, 40 hours/week and 1800 hours/year, these allocations correspond to 15%, 11.25% and 10% of working time respectively. The decreasing reference intensity permits short-term flexibility while requiring longer-term restraint. These schedules are not mandatory, and the percentages are equivalent meeting-time allowances, not measured time limits.
 
 Fractional MIC are retained throughout calculations; display to two decimal places is recommended, without changing stored balances. No intermediate rounding is required.
+
+## Declaration regimes
+
+Classify using adjusted cost before overdraft surcharges and declaration-related penalties (including family F). Thresholds are configurable reference parameters.
+
+| Regime | Cost (MIC) | Required record | Deadline |
+|---|---|---|---|
+| D0 | 0 | No individual declaration | None |
+| D1 | Greater than 0, less than 3 | Category and cost; aggregation permitted with attribution, dates and necessary chronology | End of working day |
+| D2 | At least 3, less than 10 | Initiator, recipient, purpose, tariff and applicable factors | In advance if predictable; otherwise within one working day |
+| D3 | At least 10 | D2 plus projected balances and overdraft justification where applicable | In advance if predictable; otherwise within one working day |
+
+Any interaction expected to generate or increase an overdraft requires D3 regardless of cost. No mandatory signatures, acknowledgements, individual identifiers or supporting documents are required merely for accounting. Aggregation does not postpone the effective debit or recovery conditions.

@@ -24,7 +24,13 @@ Verified reductions in administrative burden may earn rebates applied to all bal
 
 ## Declarative responsibility
 
-The initiator MUST declare predictable requests in advance, including identity, purpose, estimated tariff, multipliers and projected balances. Unexpected requests MUST be regularized within one working day. Beneficiaries MAY correct classifications but MUST NOT be required to validate or maintain the ledger. Missing declarations do not exempt requests from accounting. Requests for accounting, justification or dispute resolution are themselves chargeable. Disputes do not suspend accounting; corrections may follow arbitration.
+Every chargeable interaction MUST be accounted for. Declaration requirements MUST remain proportionate to the operational burden and consequences for available balances. Zero-cost interactions MAY be exempted from individual declaration. Low-cost interactions MAY use simplified or aggregated records, provided attribution, accounting dates, applicable costs and chronological information necessary to establish recovery conditions remain identifiable.
+
+Interactions expected to generate or increase an overdraft MUST receive extended declaration, including projected balances and justification. This does not authorise nonessential requests during recovery. Declaration deadlines MUST reflect the applicable regime and predictability of the interaction. Declaration failures MUST be assessed against the applicable regime.
+
+The initiator remains responsible for declaration and regularisation. Beneficiaries MAY correct classifications but MUST NOT be required to enter, acknowledge or systematically validate interactions. Missing declarations do not exempt requests from accounting. Requests for accounting, justification or dispute resolution are themselves chargeable. Disputes do not suspend accounting; corrections may follow arbitration.
+
+The accounting mechanism MUST NOT require information whose collection serves no operational, accounting or diagnostic purpose.
 
 Management bears responsibility for funding, maintaining and administering the system. Ordinary spreadsheets or text files MUST be sufficient; records MUST be exportable in an open documented format. No paid certification or proprietary platform is required.
 
