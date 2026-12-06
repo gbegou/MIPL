@@ -58,3 +58,7 @@ These numerical values are provisional reference parameters, not empirically cal
 ## Calibration (informative)
 
 The one-hour meeting tariff of 10 MIC corresponds to approximately six minutes of meeting time per MIC. The daily, weekly and annual allocations thus represent 72 minutes, 4.5 hours and 180 hours of equivalent meeting time, respectively. MIC also account for disruption and organisational burden; this is a reference calibration, not a universal time conversion.
+
+For illustrative working schedules of 8 hours/day, 40 hours/week and 1800 hours/year, these allocations correspond to 15%, 11.25% and 10% of working time respectively. The decreasing reference intensity permits short-term flexibility while requiring longer-term restraint. These schedules are not mandatory, and the percentages are equivalent meeting-time allowances, not measured time limits.
+
+Fractional MIC are retained throughout calculations; display to two decimal places is recommended, without changing stored balances. No intermediate rounding is required.

@@ -7,3 +7,5 @@ English consolidation; principles-only and credit-based adoption; requester-side
 - Accepted #2: independent overdraft surcharges, charged only to their corresponding ledger; updated formalism and examples.
 
 - Accepted #3: six multiplier families with maximum within each family and multiplication across families; updated reference policy, formalism and examples.
+
+- Accepted #11: abstract MIC definition, informative meeting-time calibration and allocation rationale, fractional accounting without material intermediate rounding.

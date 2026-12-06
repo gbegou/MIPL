@@ -67,3 +67,7 @@ $$
 $$
 
 Only the daily balance is negative, triggering an ORP.
+
+## Numerical precision
+
+For a nominal cost of 3 MIC and a family multiplier of 1.5, the adjusted cost is 4.5 MIC. With a zero daily balance, the daily debit is 5.625 MIC at the reference surcharge rate of 25%. A displayed debit of 5.63 MIC does not alter the underlying debit or balance. Recovery decisions use the underlying balance.

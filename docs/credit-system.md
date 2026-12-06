@@ -4,6 +4,12 @@ Version 0.3
 
 MIPL-C requires MIPL-P. Managerial Interaction Credits (MIC) represent the operational burden of requests. Each beneficiary has independent daily, weekly and annual balances shared across all requesting hierarchy levels. Each request debits all three balances. Allocations are limits, not targets.
 
+## Credit unit and numerical precision
+
+The MIC is an abstract accounting unit representing temporal, cognitive, administrative and organisational burden. Reference tariffs MAY be calibrated against equivalent meeting duration, but calibration MUST NOT limit burden to elapsed time. Reference allocations MAY be adapted to local working conditions provided the regulatory functions of the accounting periods are preserved.
+
+Fractional credits MUST be supported. Intermediate rounding MUST NOT introduce material dependence on transaction granularity. Numerical precision MUST remain proportionate to the framework's purposes. Display rounding MUST NOT modify underlying balances; recovery is determined from the underlying balance. Specialised numerical or accounting software MUST NOT be required.
+
 ## Accounting
 
 Composite requests sum their components; preparation and follow-up are charged separately unless included. Aggravating multipliers MUST be organised into families representing distinct categories of managerial failure or operational burden. Within each family only the highest applicable multiplier MUST be retained, or one if none applies. Multipliers from distinct families MUST be combined multiplicatively. Fixed penalties MUST be added afterwards. Classification MUST avoid multiple penalties for substantially identical circumstances while preserving cumulative penalties for distinct failures. Each interaction MUST be charged against all three balances. Where a balance is insufficient, an overdraft surcharge MUST be applied to the uncovered portion. Surcharges MUST be calculated independently for each accounting period and charged exclusively to the corresponding balance. Exhaustion of one allocation MUST NOT generate additional charges against another. Existing debt MUST NOT accrue compound interest. Unused positive balances expire; negative balances persist across renewals, including annual renewal. New allocations repay debt first.
