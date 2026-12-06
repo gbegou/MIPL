@@ -16,10 +16,12 @@ Daily: 12 MIC; weekly: 45 MIC; annual: 1800 MIC. Daily renewal on working days.
 | Meeting over 2 h | 25 minimum |
 | Reorganization of ongoing work | 30 |
 | Major strategic or priority change | 50 |
+| Imposed training, seminar, team-building or institutional attendance | 10/h |
+| Imposed waiting or additional travel | 10/h |
 
 ## Multipliers
 
-Retain the highest applicable multiplier in each family (default ×1), then multiply the six family values.
+Retain the highest applicable multiplier in each family (default ×1), then multiply the seven family values.
 
 | Family | Aggravating factor | Multiplier |
 |---|---|---:|
@@ -35,11 +37,14 @@ Retain the highest applicable multiplier in each family (default ×1), then mult
 | F — Declaration | Missing declaration | 2 |
 | F — Declaration | Manifestly underestimated declaration | 2 |
 | F — Declaration | Repeated declaration failure | 3 |
+| G — Operational deprivation | Significant degradation of working conditions | 1.5 |
+| G — Operational deprivation | Absence of essential connectivity or working resources | 2 |
+| G — Operational deprivation | Explicit prohibition of ordinary professional activity during otherwise available time | 3 |
 
 
 ## Fixed penalties
 
-Organizer over 10 min late +3; no useful meeting outcome, late cancellation of prepared meeting or justification of prior request +5 each; summary of summary or meeting to prepare meeting +10 each; changed instructions after completion +15.
+Organizer over 10 min late +3; no useful meeting outcome, late cancellation of prepared meeting or justification of prior request +5 each; summary of summary or meeting to prepare meeting +10 each; changed instructions after completion +15; established deliberate circumvention +10 per reconstructed interaction or related group, without duplicating penalties for the same misconduct.
 
 ## Declaration failures (provisional)
 
@@ -75,3 +80,5 @@ Classify using adjusted cost before overdraft surcharges and declaration-related
 | D3 | At least 10 | D2 plus projected balances and overdraft justification where applicable | In advance if predictable; otherwise within one working day |
 
 Any interaction expected to generate or increase an overdraft requires D3 regardless of cost. No mandatory signatures, acknowledgements, individual identifiers or supporting documents are required merely for accounting. Aggregation does not postpone the effective debit or recovery conditions.
+
+Imposed activities use the hourly tariff, including applicable preparation, assessments, waiting and additional travel without overlapping nominal time charges. G applies only to material impairment; absence of Wi-Fi alone is insufficient if reasonable alternatives exist. Redundant training may attract family D. Training unrelated to professional responsibilities is chargeable when imposed; no separate relevance multiplier is defined pending calibration.

@@ -28,3 +28,17 @@ An ORP begins. The daily debt requires five working-day renewals to reach zero, 
 In the ordinary Monday ledger, the relevant question uses D1 and may be recorded by the initiator by the end of the working day. The planned 30-minute meeting uses D2 and is declared in advance. The meeting to prepare another meeting uses D3 because its adjusted cost is 13 MIC and it generates daily debt. The urgent meeting scenario also uses D3.
 
 Three separate relevant questions costing 1 MIC each may be recorded together under D1, provided attribution, dates and necessary chronology are preserved. If the daily balance is only 0.5 MIC, a further 1 MIC question requires D3 because it would generate debt. If recovery is already active, nonessential requests remain deferred.
+
+## Circumvention and imposed activities
+
+Five messages collectively requiring a specific report are classified as one 10 MIC reporting request, not five 1 MIC questions. Established deliberate circumvention adds 10 MIC, producing an adjusted cost of 20 MIC and daily balance of -10 MIC from a full allocation. Ordinary classification errors are corrected without the deliberate-circumvention penalty.
+
+A mandatory six-hour seminar with no essential connectivity or reasonable alternative, materially preventing ordinary work during otherwise available time, costs 60 × 2 = 120 MIC, assuming no other aggravating factors.
+
+| Period | Debit | Closing balance |
+|---|---:|---:|
+| Daily | 147 | -135 |
+| Weekly | 157.5 | -112.5 |
+| Annual | 120 | 1680 |
+
+Recovery requires twelve daily renewals and three weekly renewals, assuming no further consumption or rebates. The interruption of productive activity does not cease to constitute an interruption merely because it is described as professional development.

@@ -14,6 +14,18 @@ Fractional credits MUST be supported. Intermediate rounding MUST NOT introduce m
 
 Composite requests sum their components; preparation and follow-up are charged separately unless included. Aggravating multipliers MUST be organised into families representing distinct categories of managerial failure or operational burden. Within each family only the highest applicable multiplier MUST be retained, or one if none applies. Multipliers from distinct families MUST be combined multiplicatively. Fixed penalties MUST be added afterwards. Classification MUST avoid multiple penalties for substantially identical circumstances while preserving cumulative penalties for distinct failures. Each interaction MUST be charged against all three balances. Where a balance is insufficient, an overdraft surcharge MUST be applied to the uncovered portion. Surcharges MUST be calculated independently for each accounting period and charged exclusively to the corresponding balance. Exhaustion of one allocation MUST NOT generate additional charges against another. Existing debt MUST NOT accrue compound interest. Unused positive balances expire; negative balances persist across renewals, including annual renewal. New allocations repay debt first.
 
+## Accounting integrity and prevention of circumvention
+
+Interactions MUST be classified according to substantive operational burden, regardless of medium, presentation or number of messages. Artificial fragmentation, consolidation, misclassification, intermediary substitution or temporal displacement MUST NOT reduce the attributable cost. Functionally related interactions MUST be assessed collectively where separate classification materially misrepresents burden. Administrative aggregation of independent interactions MUST NOT change their accounting treatment.
+
+Zero-cost classification MUST be restricted to relevant information requiring no action or acknowledgement and imposing no material individual or cumulative operational burden. Interactions MUST be attributed to their actual accounting periods regardless of declaration date. Corrections MUST preserve the consequences of the original transactions, including debt. Established deliberate circumvention MAY incur a specific penalty without duplicating penalties for the same misconduct. Prevention MUST NOT justify systematic surveillance, disproportionate verification or additional beneficiary obligations.
+
+## Imposed participation and operational deprivation
+
+Training, seminars, institutional events and collective activities MUST NOT be exempt solely because of their designation or objectives. Participation is imposed where attendance is mandatory or refusal entails direct or indirect adverse professional consequences. Requested or genuinely voluntary training is exempt. Mandatory legal or safety training remains chargeable and may qualify as essential.
+
+Accounting for imposed activities MUST include associated preparation, assessments, additional travel and waiting where applicable, without double-counting overlapping time. Restrictions on connectivity, documentation or equipment MAY aggravate costs where they materially impair operational capacity. Professional development, collective cohesion and institutional communication are not in themselves grounds for exemption.
+
 ## Recovery
 
 Any negative balance triggers an Operational Recovery Period (ORP). Nonessential requests MUST be deferred until balances recover. Essential safety, legal and continuity obligations remain possible and are accounted for. Repeated or prolonged debt requires reassessment of managerial practices, not automatic quota increases.
