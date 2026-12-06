@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title | escape }}</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('mipl-theme')||'auto'}catch(e){}</script>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+{% if page.math %}
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['$','$']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<style>mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%;padding:.4em 0}</style>
+{% endif %}
+</head>
+<body>
+<header class="top"><a class="brand" href="{{ '/index.html' | relative_url }}">MIPL <small>Open management framework</small></a><div class="controls">{% include version-selector.html %}<button id="theme" type="button" aria-label="Toggle light or dark mode">Theme</button></div></header>
+<div class="shell"><nav aria-label="Documentation"><span class="eyebrow">DOCUMENTATION</span>
+{% assign names = 'Overview|Glossary|Fundamental principles|Credit system|Reference policy|Formalism|Adoption and conformance|Versions' | split: '|' %}
+{% assign paths = 'index|glossary|principles|credit-system|reference-policy|formalism|adoption|versions' | split: '|' %}
+{% for slug in paths %}{% assign href = slug | prepend: '/' | append: '.html' %}<a href="{{ href | relative_url }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ names[forloop.index0] }}</a>{% endfor %}
+</nav><main>
+{% if site.release_version == 'draft' %}<div class="draft">DRAFT <span>Working version — not an official release</span></div>{% endif %}
+<article>{{ content }}</article>
+<footer> MIPL · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/gbegou/MIPL">GitHub</a></footer>
+</main></div>
+<script>
+const button=document.getElementById('theme'), root=document.documentElement;
+function dark(){return root.dataset.theme==='dark'||(root.dataset.theme!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)}
+function label(){button.textContent=dark()?'☀ Light':'☾ Dark'}
+button.addEventListener('click',()=>{root.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('mipl-theme',root.dataset.theme)}catch(e){}label()});label();
+</script></body></html>
