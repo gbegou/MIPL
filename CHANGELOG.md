@@ -17,3 +17,5 @@ English consolidation; principles-only and credit-based adoption; requester-side
 - Accepted #5: restricted essentiality during recovery, requester-side D3 justification and family H (recovery integrity).
 
 - Accepted #6: originating, relaying and contributing responsibility, shared allocations, individual accounting of collective interactions and diagnostic attribution.
+
+- Accepted #8: operational contributor terminology, glossary and proportionate dispute resolution with provisional accounting.

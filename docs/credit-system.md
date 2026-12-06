@@ -2,7 +2,7 @@
 
 Version 0.3
 
-MIPL-C requires MIPL-P. Managerial Interaction Credits (MIC) represent the operational burden of requests. Each beneficiary has independent daily, weekly and annual balances shared across all requesting hierarchy levels. Each request debits all three balances. Allocations are limits, not targets.
+MIPL-C requires MIPL-P. Managerial Interaction Credits (MIC) represent the operational burden of requests. Each operational contributor has independent daily, weekly and annual balances shared across all requesting hierarchy levels. Each request debits all three balances. Allocations are limits, not targets.
 
 ## Credit unit and numerical precision
 
@@ -18,7 +18,7 @@ Composite requests sum their components; preparation and follow-up are charged s
 
 Interactions MUST be classified according to substantive operational burden, regardless of medium, presentation or number of messages. Artificial fragmentation, consolidation, misclassification, intermediary substitution or temporal displacement MUST NOT reduce the attributable cost. Functionally related interactions MUST be assessed collectively where separate classification materially misrepresents burden. Administrative aggregation of independent interactions MUST NOT change their accounting treatment.
 
-Zero-cost classification MUST be restricted to relevant information requiring no action or acknowledgement and imposing no material individual or cumulative operational burden. Interactions MUST be attributed to their actual accounting periods regardless of declaration date. Corrections MUST preserve the consequences of the original transactions, including debt. Established deliberate circumvention MAY incur a specific penalty without duplicating penalties for the same misconduct. Prevention MUST NOT justify systematic surveillance, disproportionate verification or additional beneficiary obligations.
+Zero-cost classification MUST be restricted to relevant information requiring no action or acknowledgement and imposing no material individual or cumulative operational burden. Interactions MUST be attributed to their actual accounting periods regardless of declaration date. Corrections MUST preserve the consequences of the original transactions, including debt. Established deliberate circumvention MAY incur a specific penalty without duplicating penalties for the same misconduct. Prevention MUST NOT justify systematic surveillance, disproportionate verification or additional operational contributor obligations.
 
 ## Imposed participation and operational deprivation
 
@@ -32,7 +32,7 @@ Any negative balance triggers an Operational Recovery Period (ORP). During recov
 
 Essentiality MUST be assessed according to the consequences of postponement, not solely hierarchical authority, institutional importance, mandatory attendance or declared urgency. The initiator MUST justify essentiality through an extended declaration. Where immediate intervention is necessary, declaration MAY occur retrospectively. Essential interactions MUST remain subject to ordinary credit accounting, including applicable multipliers, penalties and overdraft surcharges. Managerial lack of anticipation MUST NOT exempt an interaction from accounting.
 
-Nonessential interactions imposed during recovery MUST remain chargeable and MAY incur an additional aggravating multiplier. Determination of essentiality MUST NOT create disproportionate procedures or transfer the burden of justification to the beneficiary. Repeated or prolonged debt requires reassessment of managerial practices, not automatic quota increases.
+Nonessential interactions imposed during recovery MUST remain chargeable and MAY incur an additional aggravating multiplier. Determination of essentiality MUST NOT create disproportionate procedures or transfer the burden of justification to the operational contributor. Repeated or prolonged debt requires reassessment of managerial practices, not automatic quota increases.
 
 ## Rebates
 
@@ -44,7 +44,7 @@ Every chargeable interaction MUST be accounted for. Declaration requirements MUS
 
 Interactions expected to generate or increase an overdraft MUST receive extended declaration, including projected balances and justification. This does not authorise nonessential requests during recovery. Declaration deadlines MUST reflect the applicable regime and predictability of the interaction. Declaration failures MUST be assessed against the applicable regime.
 
-The initiator remains responsible for declaration and regularisation. Beneficiaries MAY correct classifications but MUST NOT be required to enter, acknowledge or systematically validate interactions. Missing declarations do not exempt requests from accounting. Requests for accounting, justification or dispute resolution are themselves chargeable. Disputes do not suspend accounting; corrections may follow arbitration.
+The initiator remains responsible for declaration and regularisation. Operational contributors MAY correct classifications but MUST NOT be required to enter, acknowledge or systematically validate interactions. Missing declarations do not exempt requests from accounting. Requests for accounting, justification or dispute resolution are themselves chargeable. Disputes do not suspend accounting; corrections may follow arbitration.
 
 The accounting mechanism MUST NOT require information whose collection serves no operational, accounting or diagnostic purpose.
 
@@ -52,16 +52,26 @@ Management bears responsibility for funding, maintaining and administering the s
 
 ## Attribution and hierarchical responsibility
 
-Credit allocations MUST remain shared across all managerial entities soliciting the same beneficiary. Additional entities, hierarchical levels or intermediaries MUST NOT increase allocations.
+Credit allocations MUST remain shared across all managerial entities soliciting the same operational contributor. Additional entities, hierarchical levels or intermediaries MUST NOT increase allocations.
 
-Interactions MUST remain attributable to their originator (the entity generating the underlying request). A relay transmits the request; a contributor introduces additional requirements or aggravating circumstances. Transmission MUST NOT extinguish or transfer originating responsibility. Contributors MUST remain accountable for additional burden they generate. Transmission without additional operational burden MUST NOT generate an additional nominal charge.
+Interactions MUST remain attributable to their originator (the entity generating the underlying request). A relay transmits the request; a burden contributor introduces additional requirements or aggravating circumstances. Transmission MUST NOT extinguish or transfer originating responsibility. Burden contributors MUST remain accountable for additional burden they generate. Transmission without additional operational burden MUST NOT generate an additional nominal charge.
 
-The transmitting manager MUST identify the known origin and additional requirements. Attribution MUST remain proportionate and MUST NOT require beneficiaries to investigate managerial chains. Joint attribution is permitted where responsibility is shared; exact decomposition of interacting multipliers is not required.
+The transmitting manager MUST identify the known origin and additional requirements. Attribution MUST remain proportionate and MUST NOT require operational contributors to investigate managerial chains. Joint attribution is permitted where responsibility is shared; exact decomposition of interacting multipliers is not required.
 
-Collective interactions MUST be accounted for against each affected beneficiary's individual balances. A collective declaration MAY identify all affected beneficiaries in one record, preserving individual accounting and recovery conditions. Aggregate adjusted burden MAY be attributed to the originating or organising entity for diagnostic purposes.
+Collective interactions MUST be accounted for against each affected operational contributor's individual balances. A collective declaration MAY identify all affected operational contributors in one record, preserving individual accounting and recovery conditions. Aggregate adjusted burden MAY be attributed to the originating or organising entity for diagnostic purposes.
+
+## Dispute resolution
+
+Operational contributors MAY challenge classification, attribution, cost or essentiality, but MUST NOT be required to systematically monitor, validate or contest declarations. Silence MUST NOT constitute definitive acceptance.
+
+Disagreements SHOULD initially be resolved by direct correction. Persistent material disagreements MUST be eligible for resolution by a sufficiently impartial existing or agreed authority. The initiator MUST NOT be the sole final arbitrator of their own consumption. The organisation MUST provide a proportionate resolution mechanism.
+
+Declared costs remain provisionally applicable, with disputed adjustments identified. Missing declarations require a reasonable provisional estimate by the responsible managerial entity. Disputes MUST NOT suspend accounting or automatically terminate recovery. Corrections MUST preserve original accounting periods and debt consequences.
+
+Voluntary challenges by operational contributors are exempt. Managerial requests for justification, verification or participation in arbitration MUST be accounted for normally. Resolution MUST NOT require dedicated administrative structures, external providers or systematic reporting by operational contributors.
 
 ## Monitoring
 
-Standard indicators include consumption, penalties, time in debt, maximum debt, ORP duration and rebates relative to consumption. Per-initiator indicators may include attributed adjusted consumption, affected beneficiaries, aggravating factors, contribution to overdraft-generating interactions and attributed rebates. Shared attribution must not inflate aggregate consumption. Indicators are diagnostic, not targets or individual credit entitlements; they must not require additional beneficiary reporting. Additional reporting is chargeable. Numerical policies may be adapted without undermining mandatory mechanics.
+Standard indicators include consumption, penalties, time in debt, maximum debt, ORP duration and rebates relative to consumption. Per-initiator indicators may include attributed adjusted consumption, affected operational contributors, aggravating factors, contribution to overdraft-generating interactions and attributed rebates. Shared attribution must not inflate aggregate consumption. Indicators are diagnostic, not targets or individual credit entitlements; they must not require additional operational contributor reporting. Additional reporting is chargeable. Numerical policies may be adapted without undermining mandatory mechanics.
 
 See [reference policy](reference-policy.md) and [formalism](formalism.md).

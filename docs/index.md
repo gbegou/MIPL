@@ -17,6 +17,10 @@ The framework provides two levels of voluntary adoption: MIPL-P, the fundamental
 
 The full specification follows. The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are interpreted as described in [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) when they appear in capitals. Dedicated documentation pages remain available through the navigation menu.
 
+{% include specification/glossary.md %}
+
+---
+
 {% include specification/principles.md %}
 
 ---

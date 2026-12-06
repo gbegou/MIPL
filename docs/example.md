@@ -9,7 +9,7 @@ This non-normative example uses v0.3 accounting and starts with full balances. A
 | Planned 30-minute meeting | 5 | 5 / 5 / 5 | 6 | 39 | 1794 |
 | Meeting to prepare another meeting (15 min, +10 penalty) | 13 | 14.75 / 13 / 13 | -8.75 | 26 | 1781 |
 
-An Operational Recovery Period begins. Nonessential requests are deferred. On the next working day the daily allocation repays the debt, leaving 3.25 MIC. The other balances are unchanged absent their own renewal. No additional report is required from the beneficiary.
+An Operational Recovery Period begins. Nonessential requests are deferred. On the next working day the daily allocation repays the debt, leaving 3.25 MIC. The other balances are unchanged absent their own renewal. No additional report is required from the operational contributor.
 
 ## Alternative scenario: urgent meeting
 
@@ -51,8 +51,12 @@ Alternatively, from the same starting balances, a nonessential 30-minute meeting
 
 ## Hierarchical and collective attribution
 
-General management requests a 10 MIC report. A department head adds 15 MIC of presentation preparation. A team leader relays the request unchanged. Assuming no aggravating factors, the beneficiary incurs 25 MIC adjusted cost, attributed as 10 to general management and 15 to the department head; the relay adds zero. From full allocations the resulting balances are (-16.25, 20, 1775).
+General management requests a 10 MIC report. A department head adds 15 MIC of presentation preparation. A team leader relays the request unchanged. Assuming no aggravating factors, the operational contributor incurs 25 MIC adjusted cost, attributed as 10 to general management and 15 to the department head; the relay adds zero. From full allocations the resulting balances are (-16.25, 20, 1775).
 
 Alternatively, a 10 MIC report transmitted late by an intermediary becomes urgent through that intermediary's lack of anticipation. If family C applies at ×4 and no other factors apply, the adjusted cost is 40 MIC: the nominal 10 is attributable to the originator and the additional 30 to the intermediary.
 
-A one-hour meeting involving 20 beneficiaries costs 10 MIC per beneficiary before overdraft surcharges, assuming identical conditions and no aggravating factors. The organising entity's aggregate adjusted burden is 200 MIC, not a single 10 MIC charge. One collective declaration is sufficient if individual balances and recovery conditions remain identifiable. A six-hour imposed seminar involving 100 beneficiaries under family G ×2 represents 12,000 MIC aggregate adjusted burden (1,200 equivalent meeting person-hours), not actual elapsed attendance time.
+A one-hour meeting involving 20 operational contributors costs 10 MIC per operational contributor before overdraft surcharges, assuming identical conditions and no aggravating factors. The organising entity's aggregate adjusted burden is 200 MIC, not a single 10 MIC charge. One collective declaration is sufficient if individual balances and recovery conditions remain identifiable. A six-hour imposed seminar involving 100 operational contributors under family G ×2 represents 12,000 MIC aggregate adjusted burden (1,200 equivalent meeting person-hours), not actual elapsed attendance time.
+
+## Disputed classification
+
+An operational contributor challenges a 1 MIC classification of a request actually requiring a 10 MIC report. The declared debit remains provisional while the responsible entity reviews it. If corrected, the ledger is recalculated from the original accounting date, including overdraft consequences. The voluntary challenge is exempt; any managerial request for a separate justification meeting is chargeable. Persistent disagreement may be referred to an impartial authority without suspending recovery.

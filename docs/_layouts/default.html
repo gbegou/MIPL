@@ -14,8 +14,8 @@
 <body>
 <header class="top"><a class="brand" href="{{ '/index.html' | relative_url }}">MIPL <small>Open management framework</small></a><div class="controls">{% include version-selector.html %}<button id="theme" type="button" aria-label="Toggle light or dark mode">Theme</button></div></header>
 <div class="shell"><nav aria-label="Documentation"><span class="eyebrow">DOCUMENTATION</span>
-{% assign names = 'Overview|Fundamental principles|Credit system|Reference policy|Formalism|Adoption and conformance|Versions' | split: '|' %}
-{% assign paths = 'index|principles|credit-system|reference-policy|formalism|adoption|versions' | split: '|' %}
+{% assign names = 'Overview|Glossary|Fundamental principles|Credit system|Reference policy|Formalism|Adoption and conformance|Versions' | split: '|' %}
+{% assign paths = 'index|glossary|principles|credit-system|reference-policy|formalism|adoption|versions' | split: '|' %}
 {% for slug in paths %}{% assign href = slug | prepend: '/' | append: '.html' %}<a href="{{ href | relative_url }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ names[forloop.index0] }}</a>{% endfor %}
 </nav><main>
 {% if site.release_version == 'draft' %}<div class="draft">DRAFT <span>Working version — not an official release</span></div>{% endif %}

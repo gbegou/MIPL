@@ -37,7 +37,8 @@ tags.each do |tag|
     if File.read(File.join(source, "index.md")).include?("include specification/")
       includes = File.join(source, "_includes", "specification")
       FileUtils.mkdir_p(includes)
-      %w[principles credit-system reference-policy formalism adoption].each do |name|
+      %w[glossary principles credit-system reference-policy formalism adoption].each do |name|
+        next unless File.exist?(File.join(source, "#{name}.md"))
         body = File.read(File.join(source, "#{name}.md"))
         body = body.sub(/\A---\n.*?\n---\n/m, "")
         body = body.gsub(/^Version 0\.3\n\n/, "")

@@ -49,7 +49,7 @@ Organizer over 10 min late +3; no useful meeting outcome, late cancellation of p
 
 ## Declaration failures (provisional)
 
-Family F applies the maximum rule above. Omitted aggravating factor +3; request for beneficiary to enter interaction +5. These fixed penalties are added after multiplication. Compliance is assessed against the applicable declaration regime. Permitted aggregation is not a declaration failure.
+Family F applies the maximum rule above. Omitted aggravating factor +3; request for operational contributor to enter interaction +5. These fixed penalties are added after multiplication. Compliance is assessed against the applicable declaration regime. Permitted aggregation is not a declaration failure.
 
 ## Overdraft rates
 

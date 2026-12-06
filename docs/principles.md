@@ -8,7 +8,7 @@ Version 0.3
 4. Accountability: management MUST account for the costs it generates.
 5. Continuity: uninterrupted operational work MUST be protected.
 6. Recovery: excessive solicitation MUST be compensated by reduced solicitation.
-7. Administrative neutrality: beneficiaries MUST NOT bear the burden of administering the framework.
+7. Administrative neutrality: operational contributors MUST NOT bear the burden of administering the framework.
 8. Requester responsibility: initiators MUST bear responsibility for declaring their requests.
 9. Hierarchical neutrality: seniority MUST NOT confer exemption.
 10. Non-entitlement: past restraint creates no entitlement to future excess.
