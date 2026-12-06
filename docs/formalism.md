@@ -21,10 +21,10 @@ $$
 D_k = \max(0, C - \max(0,S_k)).
 $$
 
-The effective cost, including independent overdraft surcharges, is
+The effective debit for each accounting period is
 
 $$
-E = C + \sum_k \tau_k D_k.
+E_k = C + \tau_k D_k.
 $$
 
 ## Balance updates
@@ -32,7 +32,7 @@ $$
 Debit each balance:
 
 $$
-S_k \leftarrow S_k - E
+S_k \leftarrow S_k - E_k
 $$
 
 Renewal:
@@ -47,7 +47,7 @@ $$
 S_k \leftarrow \min(Q_k,S_k+b)
 $$
 
-Overdraft charges are computed independently from $C$, without cascading. Existing debt does not compound. An Operational Recovery Period (ORP) applies whenever any balance is negative.
+Overdraft charges are computed independently and charged only to their corresponding balance. Splitting a fixed aggregate adjusted cost into transactions leaves final balances unchanged if no renewal or rebate intervenes. Existing debt does not compound. An Operational Recovery Period (ORP) applies whenever any balance is negative.
 
 ## Worked example
 
@@ -56,15 +56,14 @@ For an adjusted cost of $C=40$ MIC, initial balances $(12,45,1800)$ and referenc
 $$
 \begin{aligned}
 D_k &= (28,0,0),\\
-E &= 40+0.25\times28\\
-  &=47.
+(E_d,E_w,E_a)&=(47,40,40).
 \end{aligned}
 $$
 
 The resulting balances are
 
 $$
-(S_d,S_w,S_a)=(-35,-2,1753).
+(S_d,S_w,S_a)=(-35,5,1760).
 $$
 
-Both daily and weekly balances are negative, triggering an ORP.
+Only the daily balance is negative, triggering an ORP.

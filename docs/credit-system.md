@@ -6,7 +6,7 @@ MIPL-C requires MIPL-P. Managerial Interaction Credits (MIC) represent the opera
 
 ## Accounting
 
-Composite requests sum their components; preparation and follow-up are charged separately unless included. Apply all applicable multipliers and then fixed penalties. Exceptional overdrafts incur independent surcharges on uncovered costs; existing debt does not accrue compound interest. All balances receive the total debit. Unused positive balances expire; negative balances persist across renewals, including annual renewal. New allocations repay debt first.
+Composite requests sum their components; preparation and follow-up are charged separately unless included. Apply all applicable multipliers and then fixed penalties. Each interaction MUST be charged against all three balances. Where a balance is insufficient, an overdraft surcharge MUST be applied to the uncovered portion. Surcharges MUST be calculated independently for each accounting period and charged exclusively to the corresponding balance. Exhaustion of one allocation MUST NOT generate additional charges against another. Existing debt MUST NOT accrue compound interest. Unused positive balances expire; negative balances persist across renewals, including annual renewal. New allocations repay debt first.
 
 ## Recovery
 
