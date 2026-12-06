@@ -21,7 +21,7 @@ Daily: 12 MIC; weekly: 45 MIC; annual: 1800 MIC. Daily renewal on working days.
 
 ## Multipliers
 
-Retain the highest applicable multiplier in each family (default ×1), then multiply the seven family values.
+Retain the highest applicable multiplier in each family (default ×1), then multiply the eight family values.
 
 | Family | Aggravating factor | Multiplier |
 |---|---|---:|
@@ -40,6 +40,7 @@ Retain the highest applicable multiplier in each family (default ×1), then mult
 | G — Operational deprivation | Significant degradation of working conditions | 1.5 |
 | G — Operational deprivation | Absence of essential connectivity or working resources | 2 |
 | G — Operational deprivation | Explicit prohibition of ordinary professional activity during otherwise available time | 3 |
+| H — Recovery integrity | Nonessential interaction imposed during recovery | 3 |
 
 
 ## Fixed penalties
@@ -82,3 +83,7 @@ Classify using adjusted cost before overdraft surcharges and declaration-related
 Any interaction expected to generate or increase an overdraft requires D3 regardless of cost. No mandatory signatures, acknowledgements, individual identifiers or supporting documents are required merely for accounting. Aggregation does not postpone the effective debit or recovery conditions.
 
 Imposed activities use the hourly tariff, including applicable preparation, assessments, waiting and additional travel without overlapping nominal time charges. G applies only to material impairment; absence of Wi-Fi alone is insufficient if reasonable alternatives exist. Redundant training may attract family D. Training unrelated to professional responsibilities is chargeable when imposed; no separate relevance multiplier is defined pending calibration.
+
+## Essentiality during recovery
+
+All essential interactions during recovery require D3, with justification of the material consequences of postponement. Immediate intervention may precede declaration. Seniority, internal deadlines, acceleration, routine reporting, institutional events, convenience and declared urgency do not by themselves establish essentiality. Family H defaults to one for legitimate essential interactions. Its surcharge does not authorise prohibited interactions. The deliberate circumvention penalty may apply only to distinct misconduct, without double counting.

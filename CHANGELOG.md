@@ -13,3 +13,5 @@ English consolidation; principles-only and credit-based adoption; requester-side
 - Accepted #4: four proportionate declaration regimes, overdraft override, requester responsibility and minimal information requirements.
 
 - Accepted #7: substance-over-form accounting, anti-circumvention, conditional zero-cost classification, imposed activities and seventh multiplier family G (operational deprivation).
+
+- Accepted #5: restricted essentiality during recovery, requester-side D3 justification and family H (recovery integrity).

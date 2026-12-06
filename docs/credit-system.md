@@ -28,7 +28,11 @@ Accounting for imposed activities MUST include associated preparation, assessmen
 
 ## Recovery
 
-Any negative balance triggers an Operational Recovery Period (ORP). Nonessential requests MUST be deferred until balances recover. Essential safety, legal and continuity obligations remain possible and are accounted for. Repeated or prolonged debt requires reassessment of managerial practices, not automatic quota increases.
+Any negative balance triggers an Operational Recovery Period (ORP). During recovery, managerial interactions MUST be deferred unless postponement would create a material and demonstrable adverse consequence relating to safety, legal or regulatory obligations, operational continuity or critical external commitments.
+
+Essentiality MUST be assessed according to the consequences of postponement, not solely hierarchical authority, institutional importance, mandatory attendance or declared urgency. The initiator MUST justify essentiality through an extended declaration. Where immediate intervention is necessary, declaration MAY occur retrospectively. Essential interactions MUST remain subject to ordinary credit accounting, including applicable multipliers, penalties and overdraft surcharges. Managerial lack of anticipation MUST NOT exempt an interaction from accounting.
+
+Nonessential interactions imposed during recovery MUST remain chargeable and MAY incur an additional aggravating multiplier. Determination of essentiality MUST NOT create disproportionate procedures or transfer the burden of justification to the beneficiary. Repeated or prolonged debt requires reassessment of managerial practices, not automatic quota increases.
 
 ## Rebates
 

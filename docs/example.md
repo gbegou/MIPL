@@ -42,3 +42,9 @@ A mandatory six-hour seminar with no essential connectivity or reasonable altern
 | Annual | 120 | 1680 |
 
 Recovery requires twelve daily renewals and three weekly renewals, assuming no further consumption or rebates. The interruption of productive activity does not cease to constitute an interruption merely because it is described as professional development.
+
+## Essential and nonessential interactions during recovery
+
+Starting from balances (-10, 30, 1700), a simple essential question costing 1 MIC requires D3 and justification. With no other aggravating factors, its debits are 1.25, 1 and 1 MIC, leaving (-11.25, 29, 1699).
+
+Alternatively, from the same starting balances, a nonessential 30-minute meeting imposed during recovery attracts family H: 5 × 3 = 15 MIC. Its debits are 18.75, 15 and 15 MIC, leaving (-28.75, 15, 1685). Accounting does not legitimise the violation. A regulatory deadline made urgent by managerial lack of anticipation may justify essentiality, but family C still applies where warranted.
