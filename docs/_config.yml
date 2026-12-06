@@ -1,0 +1,14 @@
+title: Managerial Interaction Public License
+description: An open framework for sustainable management
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+kramdown:
+  math_engine: mathjax
