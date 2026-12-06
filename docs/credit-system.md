@@ -50,8 +50,18 @@ The accounting mechanism MUST NOT require information whose collection serves no
 
 Management bears responsibility for funding, maintaining and administering the system. Ordinary spreadsheets or text files MUST be sufficient; records MUST be exportable in an open documented format. No paid certification or proprietary platform is required.
 
+## Attribution and hierarchical responsibility
+
+Credit allocations MUST remain shared across all managerial entities soliciting the same beneficiary. Additional entities, hierarchical levels or intermediaries MUST NOT increase allocations.
+
+Interactions MUST remain attributable to their originator (the entity generating the underlying request). A relay transmits the request; a contributor introduces additional requirements or aggravating circumstances. Transmission MUST NOT extinguish or transfer originating responsibility. Contributors MUST remain accountable for additional burden they generate. Transmission without additional operational burden MUST NOT generate an additional nominal charge.
+
+The transmitting manager MUST identify the known origin and additional requirements. Attribution MUST remain proportionate and MUST NOT require beneficiaries to investigate managerial chains. Joint attribution is permitted where responsibility is shared; exact decomposition of interacting multipliers is not required.
+
+Collective interactions MUST be accounted for against each affected beneficiary's individual balances. A collective declaration MAY identify all affected beneficiaries in one record, preserving individual accounting and recovery conditions. Aggregate adjusted burden MAY be attributed to the originating or organising entity for diagnostic purposes.
+
 ## Monitoring
 
-Standard indicators include consumption, penalties, time in debt, maximum debt, ORP duration and rebates relative to consumption. Indicators are diagnostic, not targets. Additional reporting is chargeable. Numerical policies may be adapted without undermining mandatory mechanics.
+Standard indicators include consumption, penalties, time in debt, maximum debt, ORP duration and rebates relative to consumption. Per-initiator indicators may include attributed adjusted consumption, affected beneficiaries, aggravating factors, contribution to overdraft-generating interactions and attributed rebates. Shared attribution must not inflate aggregate consumption. Indicators are diagnostic, not targets or individual credit entitlements; they must not require additional beneficiary reporting. Additional reporting is chargeable. Numerical policies may be adapted without undermining mandatory mechanics.
 
 See [reference policy](reference-policy.md) and [formalism](formalism.md).

@@ -48,3 +48,11 @@ Recovery requires twelve daily renewals and three weekly renewals, assuming no f
 Starting from balances (-10, 30, 1700), a simple essential question costing 1 MIC requires D3 and justification. With no other aggravating factors, its debits are 1.25, 1 and 1 MIC, leaving (-11.25, 29, 1699).
 
 Alternatively, from the same starting balances, a nonessential 30-minute meeting imposed during recovery attracts family H: 5 × 3 = 15 MIC. Its debits are 18.75, 15 and 15 MIC, leaving (-28.75, 15, 1685). Accounting does not legitimise the violation. A regulatory deadline made urgent by managerial lack of anticipation may justify essentiality, but family C still applies where warranted.
+
+## Hierarchical and collective attribution
+
+General management requests a 10 MIC report. A department head adds 15 MIC of presentation preparation. A team leader relays the request unchanged. Assuming no aggravating factors, the beneficiary incurs 25 MIC adjusted cost, attributed as 10 to general management and 15 to the department head; the relay adds zero. From full allocations the resulting balances are (-16.25, 20, 1775).
+
+Alternatively, a 10 MIC report transmitted late by an intermediary becomes urgent through that intermediary's lack of anticipation. If family C applies at ×4 and no other factors apply, the adjusted cost is 40 MIC: the nominal 10 is attributable to the originator and the additional 30 to the intermediary.
+
+A one-hour meeting involving 20 beneficiaries costs 10 MIC per beneficiary before overdraft surcharges, assuming identical conditions and no aggravating factors. The organising entity's aggregate adjusted burden is 200 MIC, not a single 10 MIC charge. One collective declaration is sufficient if individual balances and recovery conditions remain identifiable. A six-hour imposed seminar involving 100 beneficiaries under family G ×2 represents 12,000 MIC aggregate adjusted burden (1,200 equivalent meeting person-hours), not actual elapsed attendance time.
